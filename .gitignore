@@ -1,0 +1,13 @@
+# Ignorar archivos de configuración de IDEs
+.vscode/
+.idea/
+
+# Ignorar archivos de sistema
+Thumbs.db
+.DS_Store
+
+# Ignorar logs
+*.log
+
+# Si en el futuro usas Composer
+vendor/
